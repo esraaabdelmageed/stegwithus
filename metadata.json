@@ -1,0 +1,5 @@
+{
+  "name": "StegWithUS",
+  "description": "Advanced AI-powered steganography platform for hiding and recovering secret images within other images.",
+  "requestFramePermissions": []
+}
